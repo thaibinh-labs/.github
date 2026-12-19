@@ -35,11 +35,11 @@ flowchart LR
 - **Access control:** fixed roles (Owner, Manager, Cashier) with an audit log
 - **Workflow:** feature branches, pull requests, Conventional Commits, Dependabot, documented decisions
 
-## Live app
+## Live demo
 
-The web app runs at <https://bhms-web.onrender.com>. It's hosted on a free tier, so the first request can take up to a minute.
+Try it at <https://bhms-demo.onrender.com>: sign in as `owner@local` with the password `demo`. The demo runs the web app on sample data in your browser, so it loads instantly and changes reset when you reload.
 
-To try it with mock data, run the frontend locally. No backend is needed; see the [frontend README](https://github.com/thaibinh-labs/BHMS_Frontend#getting-started).
+The production app, connected to the API, runs at <https://bhms-web.onrender.com>.
 
 ---
 
