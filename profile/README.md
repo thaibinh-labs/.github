@@ -43,4 +43,4 @@ To try it with mock data, run the frontend locally. No backend is needed; see th
 
 ---
 
-Built by [Vo Thai Binh](https://github.com/ThaiBinh15804) · Licensed under MIT
+Built by [Vo Thai Binh](https://github.com/vo-thai-binh) · Licensed under MIT
